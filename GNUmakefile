@@ -24,10 +24,9 @@ VENV_NAME = py-basics
 VENV_DIR = $(ENVS_DIR)/virtualenvs/py-default
 VENV_REQUIREMENTS_DIR = $(ENVS_CONFIG_DIR)/$(VENV_NAME)
 SWITCH_NAME = ocaml-basics
-SWITCH_VERSION = 4.14.2
-OCAML_BASICS = dune utop prelude etude spinup mrmime ocamlnet cmdliner ocamlformat ocp-index alcotest xmlm camlpdf ezxmlm alcotest csv odig
+SWITCH_VERSION = 4.14.5
+OCAML_BASICS = dune utop prelude etude spinup mrmime ocamlnet cmdliner ocamlformat ocp-index alcotest xmlm camlpdf ezxmlm alcotest csv odig opam-audit data-encoding
 ETHERFACE_NAME = $(shell ip -o link | awk '{print $$2}' | grep en | tr -d ':')
-
 # make rulesets
 BASIC_RULES = homebin openssh emacs bash zsh gnupg 
 ARCH_RULES = $(BASIC_RULES) sshd python fish etc_pacman_conf boot_loader fstab opensmtpd sbcl pam sway ghostty environment_d_arch
@@ -61,7 +60,7 @@ pitype: pi
 
 fomega: pi
 
-mzero:
+mzero: pi emacs
 
 profunctor: macos
 
@@ -297,7 +296,7 @@ CABAL_VERSION = 3.18.1.0
 STACK_VERSION = 3.11.1
 HLS_VERSION = 2.14.0.0
 GHC_VERSION = 9.10.3
-AGDA_STDLIB_VERSION = 2.2
+AGDA_STDLIB_VERSION = 2.4
 
 .PHONY: install-haskell
 install-haskell:
