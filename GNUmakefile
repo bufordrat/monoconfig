@@ -60,7 +60,7 @@ pitype: pi
 
 fomega: pi
 
-mzero:
+mzero: pi emacs
 
 profunctor: macos
 
