@@ -42,7 +42,7 @@
 (setopt x-super-keysym 'meta)
 (setopt browse-url-secondary-browser-function 'browse-url-firefox)
 
-;; local mail stuff
+;; new mail notification
 (setq display-time-use-mail-icon nil
       display-time-mail-string "\N{OPEN MAILBOX WITH RAISED FLAG}"
       display-time-mail-directory (expand-file-name "~/.mail-uchicago/INBOX/new"))
