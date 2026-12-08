@@ -38,7 +38,7 @@
  '(doom-modeline-window-width-limit 50)
  '(explicit-shell-file-name "zsh")
  '(gnus-show-threads nil)
- '(gnus-summary-line-format "%&user-date;%U%R%z%I%(%[%4L: %-23,23f%]%) %s\12")
+ '(gnus-summary-line-format "%U%R%z %-20&user-date;  %(%-22,22n%) %5k  %I %s\12")
  '(inferior-lisp-program "/usr/bin/sbcl")
  '(markdown-command "pandoc -f gfm -t html5")
  '(markdown-css-paths
