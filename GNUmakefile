@@ -43,7 +43,7 @@ all: $(HOST)
 internet: all $(INTERNET_RULES)
 
 # host rules
-sequent: arch dunst firehol borg etc_hosts cron gnus ollama-systemd etc_pacman_conf etc_sudoers systemd althttpd docker docker-perms
+sequent: arch dunst firehol borg etc_hosts cron gnus ollama-systemd etc_pacman_conf etc_sudoers systemd althttpd docker docker-perms mbsync msmtp oama
 
 sexp: arch althttpd gnus networkmanager etc_hosts vnc
 
@@ -464,6 +464,19 @@ dosbox:
 .PHONY: vnc
 vnc:
 	install -m 644 $@/wayvnc-tunnel.service ~/.config/systemd/user
+
+.PHONY: mbsync
+mbsync:
+	gpg -d --pinentry-mode loopback $@/$(HOST)_mbsyncrc.gpg | install -m 444 /dev/stdin ~/.mbsyncrc
+
+.PHONY: msmtp
+msmtp:
+	gpg -d --pinentry-mode loopback $@/$(HOST)_msmtprc.gpg | install -m 444 /dev/stdin ~/.msmtprc
+
+.PHONY: oama
+oama:
+	mkdir -p ~/.config/oama
+	gpg -d --pinentry-mode loopback $@/$(HOST)_oama_config_yaml.gpg | install -m 444 /dev/stdin ~/.config/oama/config.yaml
 
 # arch packages
 X11_PACKAGES = xorg-server xorg-xinit xorg-twm xorg-xclock xorg-xsetroot xterm xorg-fonts-misc xorg-bdftopcf xorg-font-util xaw3d xclip picom dmenu rxvt-unicode
