@@ -6,7 +6,6 @@ Host *
 Host jackhammer
   HostName jackhammer.lib.uchicago.edu
   User teichman
-  Port 2222
 
 Host motacilla
   HostName motacilla.lib.uchicago.edu

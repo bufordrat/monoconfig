@@ -1,1 +1,27 @@
-(setq gnus-select-method '(nnmaildir "local" (directory "~/.maildir")))
+;; default method is Outlook mail; secondary method is local mail
+(setq gnus-select-method
+      '(nnmaildir "uchicago" (directory "~/.mail-uchicago")
+		  (nnir-search-engine notmuch)))
+(setq gnus-secondary-select-methods
+      '(
+	(nnmaildir "local" (directory "~/.maildir"))))
+
+(setq shr-image-animate nil
+      shr-color-visible-luminance-min 70
+      shr-width 84                   ;shr's fill-column, effectively
+      shr-use-fonts nil              ;no proportional fonts please!
+
+      mm-inlined-types (append
+                        (list
+                         "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+	                 "application/msword"
+			 "application/pdf")
+                        mm-inlined-types)
+      mm-discouraged-alternatives '("text/html" "image/.*"))
+
+(require 'gnus-search)
+(require 'cl-lib)
+(cl-pushnew '(nnmaildir . notmuch) gnus-search-default-engines)
+
+(gnus-demon-add-handler 'gnus-demon-scan-news 5 nil)
+(gnus-demon-init)

@@ -38,6 +38,7 @@
  '(doom-modeline-window-width-limit 50)
  '(explicit-shell-file-name "zsh")
  '(gnus-show-threads nil)
+ '(gnus-summary-line-format "%&user-date;%U%R%z%I%(%[%4L: %-23,23f%]%) %s\12")
  '(inferior-lisp-program "/usr/bin/sbcl")
  '(markdown-command "pandoc -f gfm -t html5")
  '(markdown-css-paths
@@ -45,23 +46,27 @@
  '(markdown-xhtml-body-epilogue "</article>")
  '(markdown-xhtml-body-preamble
    "<article class=\"markdown-body\" style=\"max-width:900px;margin:2em auto;padding:0 1em;\">")
+ '(message-send-mail-function 'message-send-mail-with-sendmail)
  '(package-selected-packages
-   '(0blayout agent-shell ahk-mode aider badwolf-theme base16-theme calfw
-	      crdt csv-mode diredfl docker dockerfile-mode
-	      doom-modeline dune edit-indirect ellama fish-mode
-	      gruvbox-theme haskell-mode htmlize ini-mode jsonian
-	      marginalia material-theme merlin monkeytype
-	      nerd-icons-dired odig orderless pacmacs pacman pdf-tools
-	      pkgbuild-mode projectile pyvenv rainbow-delimiters
-	      simple-httpd slp sly speed-type sway syncthing tint
-	      tuareg typit unidecode vertico visual-fill-column vlf
-	      vterm web-mode xclip))
+   '(0blayout agent-shell ahk-mode aider auth-source-xoauth2-plugin
+	      badwolf-theme base16-theme calfw crdt csv-mode diredfl
+	      docker dockerfile-mode doom-modeline dune edit-indirect
+	      ellama fish-mode gruvbox-theme haskell-mode htmlize
+	      ini-mode jsonian marginalia material-theme merlin
+	      monkeytype nerd-icons-dired oauth2 odig orderless
+	      pacmacs pacman pdf-tools pkgbuild-mode projectile pyvenv
+	      rainbow-delimiters simple-httpd slp sly speed-type sway
+	      syncthing tint tuareg typit unidecode vertico
+	      visual-fill-column vlf vterm web-mode xclip yaml-mode))
  '(pacman-pacdiff-command "sudo -S env DIFFPROG=diffmerge pacdiff")
  '(python-fill-docstring-style 'symmetric)
  '(python-shell-process-environment '("PYTHON_BASIC_REPL=1"))
+ '(sendmail-program "/usr/bin/msmtp")
  '(smtpmail-smtp-server "localhost")
  '(smtpmail-smtp-service 25 t)
- '(syncthing-default-server-token "CpGmfqrMbrd69tvjA3vP79vpsoni4ftR"))
+ '(syncthing-default-server-token "CpGmfqrMbrd69tvjA3vP79vpsoni4ftR")
+ '(user-full-name "Matt Teichman")
+ '(user-mail-address "teichman@uchicago.edu"))
 (custom-set-faces
  ;; custom-set-faces was added by Custom.
  ;; If you edit it by hand, you could mess it up, so be careful.
