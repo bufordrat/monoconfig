@@ -26,4 +26,4 @@ PATH=/home/teichman/.opam/ocaml-basics/bin:/home/teichman/bin:/home/teichman/.gh
 0 1 * * 6 /home/teichman/bin/update-branches /home/teichman/stuff/github
 
 # EVERY MINUTE: mbsync
-* * * * * flock -n /tmp/mbsync-uchicago.lock mbsync uchicago 1> /dev/null 2>&1
+# * * * * * flock -n /tmp/mbsync-uchicago.lock mbsync uchicago 1> /dev/null 2>&1
