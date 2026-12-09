@@ -19,9 +19,14 @@
                         mm-inlined-types)
       mm-discouraged-alternatives '("text/html" "image/.*"))
 
+(setq gnus-large-newsgroup nil)
+
 (require 'gnus-search)
 (require 'cl-lib)
 (cl-pushnew '(nnmaildir . notmuch) gnus-search-default-engines)
 
 (gnus-demon-add-handler 'gnus-demon-scan-news 5 nil)
 (gnus-demon-init)
+
+(setq gnus-parameters
+      '((".*" (display . all))))
