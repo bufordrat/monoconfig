@@ -53,3 +53,16 @@
 
 ;; fire up a dired buffer visiting monoconfig
 (dired "~/stuff/github/monoconfig")
+
+;; mu4e
+(use-package mu4e
+  :ensure nil
+  :commands (mu4e mu4e-update-mail-and-index)
+  :custom
+  (mu4e-get-mail-command "flock -n /tmp/mbsync-uchicago.lock mbsync uchicago")
+  (mu4e-update-interval 300)
+  (mu4e-change-filenames-when-moving t)
+  (mu4e-drafts-folder "/Drafts")
+  (mu4e-sent-folder "/Sent Items")
+  (mu4e-trash-folder "/Deleted Items")
+  (mu4e-sent-messages-behavior 'delete))
