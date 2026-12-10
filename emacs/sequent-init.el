@@ -54,6 +54,13 @@
 ;; fire up a dired buffer visiting monoconfig
 (dired "~/stuff/github/monoconfig")
 
+;; have shr ignore html's font and color
+(use-package shr
+  :ensure nil
+  :custom
+  (shr-use-colors nil)
+  (shr-use-fonts nil))
+
 ;; mu4e
 (use-package mu4e
   :ensure nil
