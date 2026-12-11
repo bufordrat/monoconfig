@@ -16,7 +16,7 @@ then
   export TERM=ansi
   # 2026-06-25 revisit this in a bit and see whether there's a
   # different way to avoid those annoying ansi escape sequences
-  export TERM=dumb
+  # export TERM=dumb
 
   grep --version | grep GNU > /dev/null && alias grep='command grep --color=auto'
   ls   --version | grep GNU > /dev/null && alias ls='command   ls   --color=auto'
