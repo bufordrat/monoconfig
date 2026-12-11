@@ -1,0 +1,52 @@
+;;; -*- lexical-binding: t -*-
+(custom-set-variables
+ ;; custom-set-variables was added by Custom.
+ ;; If you edit it by hand, you could mess it up, so be careful.
+ ;; Your init file should contain only one such instance.
+ ;; If there is more than one, they won't work right.
+ '(custom-enabled-themes '(ef-owl))
+ '(custom-safe-themes
+   '("63340904038b5a6fae25d37273c53145d2dbf4fc2774cf14924e54e436c857bc"
+     "1baa8971c6da01eef71ea6709396c4f170671205bfd565da64d471483d7beb18"
+     "91a5395d36d4d93d75f5c3e9ff0f636a22dbb8d6779960f79fadf4760f48b045"
+     "725a500f7b81726166f4f96bb4daa5c9bae0c331b8b93b1e5e985996b49aca55"
+     "98c932119b470cdff84c3c8f234510731ec8401e5a8a2fe82291335882b05b53"
+     "afafc1b662020e0ec6a2c990be9704fa3dc404139ec523dc5b5aa1117f812c59"
+     "d9f7c3faecd19bfbd85840b4331869c5a66af42161e221a51e06d9d7262ef80b"
+     "00cec71d41047ebabeb310a325c365d5bc4b7fab0a681a2a108d32fb161b4006"
+     "b781f565919dfe4065aa25abe53ae7de038ada33e4ae5495348b31dd55c62dce"
+     "1b1928d7b9b8d4771a71abb4ab18d0bb0b07530a8b800363e32763181469280a"
+     "89cfd894a3afbb42f20922f52991a1891ed322287c8d6f2728ea414d1f85e721"
+     "442b21a83813d6d695e6b08f91abeb118e1e6a47ab72f2cae8a15d71b86dbc5a"
+     "3a477c3f35e1b6cee45dd439521fe96a984961ee5f09403916d2b0f18fe73254"
+     "99421a3b9c844fbf523b899408691c7e73d677d712eaf08d8b1444e28013b1d5"
+     "b44766971c458d0a1f68113b6cdce6e415120c2df14d390dbc33787e0ca616ae"
+     "c41d5ee58113942361e93384f0aa0e0ac4053ca61b3265f83d537b3af7ef0aaa"
+     "1106f64867a57b02a0f48851b734527b2b77b9d43b7b2aeab97e355bd5befae4"
+     "5d96403f013cc9b198299970d1e4cefa470e7318beb441a75e076cdd18e4c4b1"
+     "4b3ee2dd7e506eb89ac544c1028219a4891eb8566c7c86916ce9b6348d8d4fdc"
+     "ab1d5900c1e97bd93ebc6c6655f7ca1eefe25e2ffdecfb23011a1948e4b50652"
+     "f0bb4eb2f20d88161ff8b66bba07a063aea8ead30813093eaf790551cdd173f1"
+     "6945dadc749ac5cbd47012cad836f92aea9ebec9f504d32fe89a956260773ca4"
+     "7a424478cb77a96af2c0f50cfb4e2a88647b3ccca225f8c650ed45b7f50d9525"
+     "138ed99a323c1b93c52f4b3726caf2bc634b79a76fa63a3d3aff76394db5f28f"
+     "967c23e9ba179b80560774419f081df22e7674aac23c5c550b817e4a1ce7d058"
+     "571c36b70f086c01f2b370bfcf32a5249ee2f707202d8def95dc26928b2d90fc"
+     "039112154ee5166278a7b65790c665fe17fd21c84356b7ad4b90c29ffe0ad606"
+     "a50d025e0eb240f59748be7fcd3251a4b0372071546443e57f701f8a8531b764"
+     "a07c53c3c821494eaf093a3a822a392cab173e26f9918a27c4198d18d94a9114"
+     "f97a59acd14accb731637967de96b5c88f89ddbc49ba5adb215cbe88f7dd743b"
+     "3f106811a7502dcca1b7b54686d3fafb2210cb9e27a8b5acbb71b8987a58fe60"
+     default))
+ '(package-selected-packages
+   '(calfw cyberpunk-theme diredfl doom-modeline doom-themes dune
+	   ef-themes haskell-mode htmlize magit marginalia
+	   markdown-mode merlin modus-themes nerd-icons-dired
+	   orderless pdf-tools projectile pyvenv rainbow-delimiters
+	   ready-player tuareg vertico vlf web-mode xclip)))
+(custom-set-faces
+ ;; custom-set-faces was added by Custom.
+ ;; If you edit it by hand, you could mess it up, so be careful.
+ ;; Your init file should contain only one such instance.
+ ;; If there is more than one, they won't work right.
+ )
