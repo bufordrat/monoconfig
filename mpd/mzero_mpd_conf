@@ -11,14 +11,14 @@
 # be disabled and audio files will only be accepted over ipc socket (using
 # file:// protocol) or streaming files over an accepted protocol.
 #
-music_directory		"/home/pi/Music"
+music_directory		"/mnt/music"
 #
 # This setting sets the MPD internal playlist directory. The purpose of this
 # directory is storage for playlists created by MPD. The server will use
 # playlist files not created by the server but only if they are in the MPD
 # format. This setting defaults to playlist saving being disabled.
 #
-playlist_directory		"/home/pi/.config/mpd/playlists"
+playlist_directory		"/home/teichman/.config/mpd/playlists"
 #
 # This setting sets the location of the MPD database. This file is used to
 # load the database at server start up and store the database while the
@@ -26,7 +26,7 @@ playlist_directory		"/home/pi/.config/mpd/playlists"
 # MPD to accept files over ipc socket (using file:// protocol) or streaming
 # files over an accepted protocol.
 #
-db_file			"/home/pi/.config/mpd/database"
+db_file			"/home/teichman/.config/mpd/database"
 #
 # These settings are the locations for the daemon log files for the daemon.
 # These logs are great for troubleshooting, depending on your log_level
@@ -36,25 +36,25 @@ db_file			"/home/pi/.config/mpd/database"
 # setting defaults to logging to syslog, or to journal if mpd was started as
 # a systemd service.
 #
-log_file			"/home/pi/.config/mpd/mpd.log"
+log_file			"/home/teichman/.config/mpd/mpd.log"
 #
 # This setting sets the location of the file which stores the process ID
 # for use of mpd --kill and some init scripts. This setting is disabled by
 # default and the pid file will not be stored.
 #
-pid_file			"/home/pi/.config/mpd/pid"
+pid_file			"/home/teichman/.config/mpd/pid"
 #
 # This setting sets the location of the file which contains information about
 # most variables to get MPD back into the same general shape it was in before
 # it was brought down. This setting is disabled by default and the server
 # state will be reset on server start up.
 #
-state_file			"/home/pi/.config/mpd/state"
+state_file			"/home/teichman/.config/mpd/state"
 #
 # The location of the sticker database.  This is a database which
 # manages dynamic information attached to songs.
 #
-sticker_file                   "/home/pi/.config/mpd/sticker.sql"
+sticker_file                   "/home/teichman/.config/mpd/sticker.sql"
 #
 ###############################################################################
 
@@ -121,7 +121,7 @@ sticker_file                   "/home/pi/.config/mpd/sticker.sql"
 # This setting enables automatic update of MPD's database when files in
 # music_directory are changed.
 #
-auto_update    "yes"
+auto_update    "no"
 #
 # Limit the depth of the directories being watched, 0 means only watch
 # the music directory itself.  There is no limit by default.
