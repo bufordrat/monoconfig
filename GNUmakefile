@@ -31,7 +31,7 @@ ETHERFACE_NAME = $(shell ip -o link | awk '{print $$2}' | grep en | tr -d ':')
 BASIC_RULES = homebin openssh emacs bash zsh gnupg 
 ARCH_RULES = $(BASIC_RULES) sshd python fish etc_pacman_conf boot_loader fstab opensmtpd sbcl pam sway ghostty environment_d_arch
 
-PI_RULES = $(BASIC_RULES) mpd raspi fbterm fstab environment_d_pi
+PI_RULES = $(BASIC_RULES) mpd raspi fbterm fstab 
 MACOS_RULES = $(BASIC_RULES) iterm python ghostty sbcl fish
 INTERNET_RULES = install-python install-ocaml install-agda
 ANDROID_RULES = zsh termux-sshd
@@ -48,7 +48,6 @@ sequent: arch dunst firehol borg etc_hosts cron gnus ollama-systemd etc_pacman_c
 sexp: arch althttpd gnus networkmanager etc_hosts vnc
 
 kleisli: arch etc_hosts cron gnus mpd herbstluftwm samba abcde networkmanager systemd x11
-# intel
 
 substructural: macos dosbox
 
@@ -56,9 +55,9 @@ subtype: arch netctl networkmanager
 
 semigroup: 
 
-pitype: pi
+pitype: pi environment_d_pi
 
-fomega: pi
+fomega: pi environment_d_pi
 
 mzero: pi emacs
 
