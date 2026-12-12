@@ -17,5 +17,10 @@ fi
 # get $EDITOR to behave in Emacs
 export EDITOR=figure_out_editor_variable
 
+# have a fixed SSH agent socket even when it's forwarded
+if [ -S "$SSH_AUTH_SOCK" ] && [ "$SSH_AUTH_SOCK" != "$XDG_RUNTIME_DIR/openssh_agent" ]; then
+    ln -sf "$SSH_AUTH_SOCK" "$XDG_RUNTIME_DIR/openssh_agent"
+fi
+
 # turn off annoying apt ANSI escapes
 export APT_NO_COLOR=1
