@@ -1,1 +1,5 @@
-(setq gnus-select-method '(nnmaildir "local" (directory "~/.maildir")))
+;; default method is Outlook mail; secondary method is local mail
+(setq gnus-select-method
+      '(nnmaildir "local" (directory "~/.maildir")))
+
+(setq gnus-large-newsgroup nil)

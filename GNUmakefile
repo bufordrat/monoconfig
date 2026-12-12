@@ -43,7 +43,7 @@ all: $(HOST)
 internet: all $(INTERNET_RULES)
 
 # host rules
-sequent: arch dunst firehol borg etc_hosts cron gnus ollama-systemd etc_pacman_conf etc_sudoers systemd althttpd docker docker-perms
+sequent: arch dunst firehol borg etc_hosts cron gnus ollama-systemd etc_pacman_conf etc_sudoers systemd althttpd docker docker-perms mbsync msmtp oama
 
 sexp: arch althttpd gnus networkmanager etc_hosts vnc
 
@@ -465,13 +465,26 @@ dosbox:
 vnc:
 	install -m 644 $@/wayvnc-tunnel.service ~/.config/systemd/user
 
+.PHONY: mbsync
+mbsync:
+	gpg -d --pinentry-mode loopback $@/$(HOST)_mbsyncrc.gpg | install -m 444 /dev/stdin ~/.mbsyncrc
+
+.PHONY: msmtp
+msmtp:
+	gpg -d --pinentry-mode loopback $@/$(HOST)_msmtprc.gpg | install -m 444 /dev/stdin ~/.msmtprc
+
+.PHONY: oama
+oama:
+	mkdir -p ~/.config/oama
+	gpg -d --pinentry-mode loopback $@/$(HOST)_oama_config_yaml.gpg | install -m 444 /dev/stdin ~/.config/oama/config.yaml
+
 # arch packages
 X11_PACKAGES = xorg-server xorg-xinit xorg-twm xorg-xclock xorg-xsetroot xterm xorg-fonts-misc xorg-bdftopcf xorg-font-util xaw3d xclip picom dmenu rxvt-unicode
 NM_PACKAGES = networkmanager networkmanager-openconnect network-manager-applet gcr libnma-gtk4 libnma webkit2gtk-4.1
 DOCKER_PACKAGES = docker docker-compose docker-buildx
 WAYLAND_PACKAGES = sway swaylock nwg-displays wmenu swayidle wlopm ghostty wl-clipboard
-ARCH_PACKAGES = linux-lts lvm2 tree herbstluftwm ntp man-pages bind inetutils fish openssh gnupg zsh dunst grim emacs-wayland opam texlive m4 ascii dhcpcd borg wget firefox less man net-tools cronie opensmtpd s-nail syncthing nodejs npm zip ollama signal-desktop w3m smartmontools gdb fossil openbsd-netcat util-linux mercurial jq android-tools cmake sbcl quicklisp $(DOCKER_PACKAGES) $(NM_PACKAGES) $(WAYLAND_PACKAGES)
-AUR_PACKAGES = yay profont-otb montecarlo-font claude-code claude-agent-acp
+ARCH_PACKAGES = linux-lts lvm2 tree herbstluftwm ntp man-pages bind inetutils fish openssh gnupg zsh dunst grim emacs-wayland opam texlive m4 ascii dhcpcd borg wget firefox less man net-tools cronie opensmtpd s-nail syncthing nodejs npm zip ollama signal-desktop w3m smartmontools gdb fossil openbsd-netcat util-linux mercurial jq android-tools cmake sbcl quicklisp isync msmtp $(DOCKER_PACKAGES) $(NM_PACKAGES) $(WAYLAND_PACKAGES)
+AUR_PACKAGES = yay profont-otb montecarlo-font claude-code claude-agent-acp oama
 
 # other platforms' packages
 PI_PACKAGES = openssh gnupg zsh mpd ascii xclip wl-clipboard fbterm opam

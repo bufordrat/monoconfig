@@ -271,7 +271,7 @@
 ;;   files for more domain-specific setq-s/setopts)
 ;; (setq backup-directory-alist '(("." . "~/.squiggles")))
 ;; (setq blink-cursor-mode nil)
-(setq browse-url-browser-function 'eww-browse-url)
+(setq browse-url-browser-function 'browse-url-firefox)
 (setq comint-buffer-maximum-size 65336)
 (setq confirm-kill-emacs nil)
 (setq confirm-kill-processes nil)
