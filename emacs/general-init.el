@@ -288,3 +288,23 @@
 ;; (setq truncate-partial-width-windows nil)
 (setq tuareg-opam-insinuate t)
 (setq auto-save-default nil)
+
+;; clean up OSC garbage in shell mode
+(defun kw-ansi-osc-shell-mode-filter (&optional ignored)
+  "Clean up ANSI OSC escapes which are not supported by `shell-mode'."
+  (let ((start-marker
+         (or comint-last-output-start
+             (point-min-marker)))
+        (end-marker
+         (process-mark
+          (get-buffer-process (current-buffer)))))
+    (ansi-osc-apply-on-region start-marker end-marker)))
+(add-to-list 'comint-output-filter-functions 'kw-ansi-osc-shell-mode-filter)
+
+;; clean up OSC garbage in M-x man
+(defun Man-cleanup-url-escapes ()
+  "Clean up ANSI OSC escapes which are not supported by `Man-mode'."
+  (let ((inhibit-read-only t))
+    (save-excursion
+      (ansi-osc-apply-on-region (point-min) (point-max)))))
+(add-hook 'Man-cooked-hook 'Man-cleanup-url-escapes)
